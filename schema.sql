@@ -5,8 +5,8 @@ CREATE TABLE IF NOT EXISTS todos (
     completed   BOOLEAN NOT NULL DEFAULT FALSE,
     hierarchy   INTEGER DEFAULT 0,
     created_at  TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-    updated_at  TIMESTAMPTZ
+    updated_at  TIMESTAMPTZ,
     description TEXT,
     notes TEXT,
-    due_date TIMESTAMPTZ;
+    due_date TIMESTAMPTZ
 );
